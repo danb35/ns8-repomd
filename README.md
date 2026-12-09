@@ -2,7 +2,6 @@
 
 A [NethServer 8](https://www.nethserver.org) software repository for:
 
-- [powerdns](https://github.com/danb35/ns8-powerdns): authoritative DNS server with DNSSEC and cluster replication
 - [dnsapi](https://github.com/danb35/ns8-dnsapi): an HTTPS API that lets billing portals,
   customers' scripts and ACME DNS-01 clients manage DNS records through dnshelper.
   Testing releases only for now: turn on **Testing** for this repository to see it. It needs
@@ -10,11 +9,12 @@ A [NethServer 8](https://www.nethserver.org) software repository for:
 - [theme](https://github.com/danb35/ns8-theme): dark mode and a Light / Dark / System switcher
   for the cluster-admin web interface, app pages included. Install it on the leader node.
 
-**[dnshelper](https://github.com/danb35/ns8-dnshelper) and [automx](https://github.com/danb35/ns8-automx)
-have moved to [NethForge](https://github.com/NethServer/ns8-nethforge)** and are no longer listed
-here. Every NS8 cluster already has the NethForge repository, disabled by default: in the cluster
-admin UI, open **Settings → Software repositories** and enable `nethforge`. An installed dnshelper or
-automx keeps running and needs no reinstall; it is offered updates again once NethForge is enabled.
+**[dnshelper](https://github.com/danb35/ns8-dnshelper), [automx](https://github.com/danb35/ns8-automx)
+and [powerdns](https://github.com/danb35/ns8-powerdns) have moved to
+[NethForge](https://github.com/NethServer/ns8-nethforge)** and are no longer listed here. Every NS8
+cluster already has the NethForge repository, disabled by default: in the cluster admin UI, open
+**Settings → Software repositories** and enable `nethforge`. An installed dnshelper, automx or
+powerdns keeps running and needs no reinstall; it is offered updates again once NethForge is enabled.
 
 ## Using the repository
 
